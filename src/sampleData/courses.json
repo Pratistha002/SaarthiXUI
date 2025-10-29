@@ -1,0 +1,193 @@
+[
+	{
+		"id": 1,
+		"title": "Introduction to React",
+		"description": "Learn components, props, state, and hooks to build modern UIs.",
+		"topic": "Frontend",
+		"difficulty": "Beginner",
+		"durationHours": 8,
+		"rating": 4.7,
+		"popularity": 930,
+		"createdAt": "2024-11-01T00:00:00.000Z",
+		"instructor": { "name": "Alex Sharma" },
+		"bannerColor": "linear-gradient(135deg,#e0f2fe 0%,#f0f9ff 100%)",
+		"modules": [
+			{
+				"id": "m1",
+				"title": "Getting Started",
+				"lessons": [
+					{ "id": "l1", "title": "What is React?" },
+					{ "id": "l2", "title": "JSX and Components" }
+				]
+			},
+			{
+				"id": "m2",
+				"title": "State and Props",
+				"lessons": [
+					{ "id": "l3", "title": "Props Drilling & Composition" },
+					{ "id": "l4", "title": "useState and useEffect", "attachments": [{ "label": "Cheatsheet", "url": "https://react.dev" }], "quiz": { "questions": [ { "prompt": "Which hook manages state?", "options": ["useMemo", "useState", "useRef"], "answer": 1 } ] } }
+				]
+			}
+		]
+	},
+	{
+		"id": 2,
+		"title": "Data Structures in JavaScript",
+		"description": "Master arrays, maps, sets, and algorithmic problem-solving.",
+		"topic": "CS",
+		"difficulty": "Intermediate",
+		"durationHours": 10,
+		"rating": 4.6,
+		"popularity": 700,
+		"createdAt": "2025-02-10T00:00:00.000Z",
+		"instructor": { "name": "Nisha Verma" },
+		"bannerColor": "linear-gradient(135deg,#dcfce7 0%,#f0fdf4 100%)",
+		"modules": [
+			{ "id": "m1", "title": "Core Structures", "lessons": [ { "id": "l1", "title": "Arrays" }, { "id": "l2", "title": "Maps & Sets" } ] }
+		]
+	},
+	{
+		"id": 3,
+		"title": "Intro to SQL",
+		"description": "Query relational databases with SELECT, JOIN, GROUP BY, and more.",
+		"topic": "Backend",
+		"difficulty": "Beginner",
+		"durationHours": 6,
+		"rating": 4.5,
+		"popularity": 820,
+		"createdAt": "2025-05-04T00:00:00.000Z",
+		"instructor": { "name": "Ishaan Gupta" },
+		"bannerColor": "linear-gradient(135deg,#fee2e2 0%,#fff1f2 100%)",
+		"modules": [
+			{ "id": "m1", "title": "SQL Basics", "lessons": [ { "id": "l1", "title": "SELECT" }, { "id": "l2", "title": "WHERE and ORDER BY" } ] }
+		]
+	},
+	{
+		"id": 4,
+		"title": "Advanced React Patterns",
+		"description": "Context, reducers, compound components, and performance patterns.",
+		"topic": "Frontend",
+		"difficulty": "Advanced",
+		"durationHours": 9,
+		"rating": 4.8,
+		"popularity": 610,
+		"createdAt": "2025-06-18T00:00:00.000Z",
+		"instructor": { "name": "Meera Rao" },
+		"bannerColor": "linear-gradient(135deg,#fae8ff 0%,#fdf4ff 100%)",
+		"modules": [ { "id": "m1", "title": "Patterns", "lessons": [ { "id": "l1", "title": "Compound Components" } ] } ]
+	},
+	{
+		"id": 5,
+		"title": "Node.js APIs with Express",
+		"description": "Build RESTful APIs with routing, auth, and testing.",
+		"topic": "Backend",
+		"difficulty": "Intermediate",
+		"durationHours": 12,
+		"rating": 4.6,
+		"popularity": 900,
+		"createdAt": "2025-03-02T00:00:00.000Z",
+		"instructor": { "name": "Arun Nair" },
+		"bannerColor": "linear-gradient(135deg,#e0e7ff 0%,#eef2ff 100%)",
+		"modules": [ { "id": "m1", "title": "Express Basics", "lessons": [ { "id": "l1", "title": "Routing" } ] } ]
+	},
+	{
+		"id": 6,
+		"title": "Python for Data Analysis",
+		"description": "Pandas, NumPy, and data wrangling for analytics workflows.",
+		"topic": "Data",
+		"difficulty": "Beginner",
+		"durationHours": 14,
+		"rating": 4.7,
+		"popularity": 1050,
+		"createdAt": "2025-04-10T00:00:00.000Z",
+		"instructor": { "name": "Sana Khan" },
+		"bannerColor": "linear-gradient(135deg,#fff7ed 0%,#fffbeb 100%)",
+		"modules": [ { "id": "m1", "title": "Pandas", "lessons": [ { "id": "l1", "title": "Series & DataFrames" } ] } ]
+	},
+	{
+		"id": 7,
+		"title": "Docker & Kubernetes Fundamentals",
+		"description": "Containerize apps and orchestrate deployments with K8s.",
+		"topic": "DevOps",
+		"difficulty": "Intermediate",
+		"durationHours": 11,
+		"rating": 4.5,
+		"popularity": 740,
+		"createdAt": "2025-01-22T00:00:00.000Z",
+		"instructor": { "name": "Prakash Iyer" },
+		"bannerColor": "linear-gradient(135deg,#ecfccb 0%,#f7fee7 100%)",
+		"modules": [ { "id": "m1", "title": "Containers", "lessons": [ { "id": "l1", "title": "Docker Basics" } ] } ]
+	},
+	{
+		"id": 8,
+		"title": "Foundations of Cloud (AWS)",
+		"description": "Core AWS services, IAM, networking, and cost basics.",
+		"topic": "Cloud",
+		"difficulty": "Beginner",
+		"durationHours": 8,
+		"rating": 4.4,
+		"popularity": 650,
+		"createdAt": "2024-12-12T00:00:00.000Z",
+		"instructor": { "name": "Ritika Desai" },
+		"bannerColor": "linear-gradient(135deg,#ffedd5 0%,#fff7ed 100%)",
+		"modules": [ { "id": "m1", "title": "Compute & Storage", "lessons": [ { "id": "l1", "title": "EC2" } ] } ]
+	},
+	{
+		"id": 9,
+		"title": "Machine Learning Crash Course",
+		"description": "Supervised learning, model evaluation, and pipelines.",
+		"topic": "AI",
+		"difficulty": "Intermediate",
+		"durationHours": 10,
+		"rating": 4.6,
+		"popularity": 870,
+		"createdAt": "2025-07-01T00:00:00.000Z",
+		"instructor": { "name": "Kabir Malhotra" },
+		"bannerColor": "linear-gradient(135deg,#e2e8f0 0%,#f1f5f9 100%)",
+		"modules": [ { "id": "m1", "title": "ML Basics", "lessons": [ { "id": "l1", "title": "Linear Regression" } ] } ]
+	},
+	{
+		"id": 10,
+		"title": "TypeScript for React Developers",
+		"description": "Types, generics, and patterns for safer React apps.",
+		"topic": "Frontend",
+		"difficulty": "Intermediate",
+		"durationHours": 7,
+		"rating": 4.5,
+		"popularity": 560,
+		"createdAt": "2025-03-28T00:00:00.000Z",
+		"instructor": { "name": "Divya Patel" },
+		"bannerColor": "linear-gradient(135deg,#dbeafe 0%,#eff6ff 100%)",
+		"modules": [ { "id": "m1", "title": "TS Basics", "lessons": [ { "id": "l1", "title": "Types & Interfaces" } ] } ]
+	},
+	{
+		"id": 11,
+		"title": "Relational Database Design",
+		"description": "Normalization, schema design, and indexing strategies.",
+		"topic": "Backend",
+		"difficulty": "Advanced",
+		"durationHours": 9,
+		"rating": 4.7,
+		"popularity": 480,
+		"createdAt": "2025-06-05T00:00:00.000Z",
+		"instructor": { "name": "Harsha Menon" },
+		"bannerColor": "linear-gradient(135deg,#fce7f3 0%,#fdf2f8 100%)",
+		"modules": [ { "id": "m1", "title": "Modeling", "lessons": [ { "id": "l1", "title": "ER Diagrams" } ] } ]
+	},
+	{
+		"id": 12,
+		"title": "Git & GitHub Mastery",
+		"description": "Branching, PRs, workflows, and collaboration best practices.",
+		"topic": "CS",
+		"difficulty": "Beginner",
+		"durationHours": 5,
+		"rating": 4.3,
+		"popularity": 990,
+		"createdAt": "2024-10-08T00:00:00.000Z",
+		"instructor": { "name": "Jyoti K" },
+		"bannerColor": "linear-gradient(135deg,#e9d5ff 0%,#faf5ff 100%)",
+		"modules": [ { "id": "m1", "title": "Git Basics", "lessons": [ { "id": "l1", "title": "Commit & Branch" } ] } ]
+	}
+]
+
+

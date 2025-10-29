@@ -1,0 +1,9 @@
+{
+	"title": "React Basics Quiz",
+	"questions": [
+		{ "prompt": "React is a __?", "options": ["Framework", "Library", "Language"], "answer": 1 },
+		{ "prompt": "Which hook adds state?", "options": ["useRef", "useEffect", "useState"], "answer": 2 }
+	]
+}
+
+
